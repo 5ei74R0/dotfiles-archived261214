@@ -1,3 +1,7 @@
+⚠️ This repository (5ei74R0/dotfiles) is now a public archive.
+
+---
+
 # Simple, Rust-Centric `dotfiles`
 Quick castling w/ `install.sh`
 
